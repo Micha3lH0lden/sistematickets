@@ -1,0 +1,21 @@
+.ticket {
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
+  background: #ffffff;
+  border-left: 5px solid #0d6efd;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.ticket.alta {
+  border-left-color: #dc3545;
+  background: #ffe5e5;
+}
+
+.ticket.baja {
+  border-left-color: #198754;
+}
+
+.ticket.leido {
+  opacity: 0.6;
+}
